@@ -75,7 +75,8 @@ I love turning ideas into performant and elegant applications.
 
 ## 🔭 Currently working on
 
-🌱 Farm planning software – Les Fermes Debout (Ex: NEOFARM) 
+🌱 Farm planning software – Les Fermes Debout (Ex: NEOFARM)
+
 🎧 Loop – matching app for musicians  
 
 ## 🌱 Currently learning
