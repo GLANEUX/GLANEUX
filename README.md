@@ -13,6 +13,7 @@
 ## 💫 About Me
 
 💻 Full-stack developer in MBA (work-study) at **Les Fermes Debout (Ex: NEOFARM)**  
+💻 Work account : [github.com/glaneux-neofarm](https://github.com/glaneux-neofarm) 
 
 🌱 Building digital tools for agro-ecology & farm planning  
 🚀 Creator of **Loop** – the matching app for musicians  
